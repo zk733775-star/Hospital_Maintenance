@@ -9,18 +9,26 @@
         <field name="target">current</field>
     </record>
 
+    <!-- Equipment Window Action -->
+    <record id="action_hmms_equipment" model="ir.actions.act_window">
+        <field name="name">Hospital Equipment</field>
+        <field name="res_model">maintenance.equipment</field>
+        <field name="view_mode">list,form</field>
+        <field name="target">current</field>
+    </record>
+
     <!-- Main Hospital Maintenance Menu -->
     <menuitem
             id="menu_hospital_maintenance_root"
             name="Hospital Maintenance"
             sequence="10"
     />
-
     <!-- Equipment Menu -->
     <menuitem
             id="menu_hmms_equipment"
             name="Equipment"
             parent="menu_hospital_maintenance_root"
+            action="action_hmms_equipment"
             sequence="10"
     />
 

@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <!-- Equipment List View -->
+    <record id="view_maintenance_equipment_list" model="ir.ui.view">
+        <field name="name">maintenance.equipment.list</field>
+        <field name="model">maintenance.equipment</field>
+        <field name="arch" type="xml">
+            <list string="Hospital Equipment">
+                <field name="name"/>
+                <field name="equipment_code"/>
+                <field name="serial_number"/>
+                <field name="manufacturer"/>
+                <field name="location"/>
+                <field name="department"/>
+                <field name="operational"/>
+            </list>
+        </field>
+    </record>
+    <!-- Equipment Form View -->
+    <record id="view_maintenance_equipment_form" model="ir.ui.view">
+        <field name="name">maintenance.equipment.form</field>
+        <field name="model">maintenance.equipment</field>
+        <field name="arch" type="xml">
+            <form string="Hospital Equipment">
+                <sheet>
+                    <div class="oe_title">
+                        <label for="name"/>
+                        <h1>
+                            <field name="name"
+                                   placeholder="Enter Equipment Name"/>
+                        </h1>
+                    </div>
+                    <group>
+                        <group string="Equipment Information">
+                            <field name="equipment_code"/>
+                            <field name="serial_number"/>
+                            <field name="manufacturer"/>
+                            <field name="model_number"/>
+                        </group>
+                        <group string="Purchase and Warranty">
+                            <field name="purchase_date"/>
+                            <field name="warranty_expiry_date"/>
+                            <field name="equipment_age"/>
+                            <field name="equipment_cost"/>
+                        </group>
+                        <group string="Hospital Information">
+                            <field name="location"/>
+                            <field name="department"/>
+                            <field name="responsible_person"/>
+                            <field name="operational"/>
+                            <field name="active"/>
+                        </group>
+                    </group>
+                    <notebook>
+                        <page string="Additional Information">
+                            <field name="notes"
+                                   placeholder="Enter equipment notes..."/>
+                        </page>
+                    </notebook>
+                </sheet>
+            </form>
+        </field>
+    </record>
+</odoo>

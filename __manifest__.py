@@ -12,6 +12,8 @@
         'product',
     ],
     'data': [
+        'security/ir.model.access.csv',
+        'views/maintenance_equipment_views.xml',
         'views/maintenance_menus.xml',
     ],
     'installable': True,
