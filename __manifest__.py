@@ -11,7 +11,9 @@
         'hr',
         'product',
     ],
-    'data': [],
+    'data': [
+        'views/maintenance_menus.xml',
+    ],
     'installable': True,
     'application': True,
 }

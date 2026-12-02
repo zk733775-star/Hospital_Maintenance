@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+
+    <!-- Contacts Demo Window Action -->
+    <record id="action_hmms_contacts_demo" model="ir.actions.act_window">
+        <field name="name">Contacts Demo</field>
+        <field name="res_model">res.partner</field>
+        <field name="view_mode">list,form</field>
+        <field name="target">current</field>
+    </record>
+
+    <!-- Main Hospital Maintenance Menu -->
+    <menuitem
+            id="menu_hospital_maintenance_root"
+            name="Hospital Maintenance"
+            sequence="10"
+    />
+
+    <!-- Equipment Menu -->
+    <menuitem
+            id="menu_hmms_equipment"
+            name="Equipment"
+            parent="menu_hospital_maintenance_root"
+            sequence="10"
+    />
+
+    <!-- Maintenance Requests Menu -->
+    <menuitem
+            id="menu_hmms_requests"
+            name="Maintenance Requests"
+            parent="menu_hospital_maintenance_root"
+            sequence="20"
+    />
+
+    <!-- Preventive Maintenance Menu -->
+    <menuitem
+            id="menu_hmms_preventive"
+            name="Preventive Maintenance"
+            parent="menu_hospital_maintenance_root"
+            sequence="30"
+    />
+
+    <!-- Corrective Maintenance Menu -->
+    <menuitem
+            id="menu_hmms_corrective"
+            name="Corrective Maintenance"
+            parent="menu_hospital_maintenance_root"
+            sequence="40"
+    />
+
+    <!-- Configuration Menu -->
+    <menuitem
+            id="menu_hmms_configuration"
+            name="Configuration"
+            parent="menu_hospital_maintenance_root"
+            sequence="50"
+    />
+
+    <!-- Contacts Demo Menu -->
+    <menuitem
+            id="menu_hmms_contacts_demo"
+            name="Contacts Demo"
+            parent="menu_hospital_maintenance_root"
+            action="action_hmms_contacts_demo"
+            sequence="60"
+    />
+
+</odoo>
